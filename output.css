@@ -1,0 +1,14 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+body{
+    justify-content: center;
+    align-items: center;
+    display:flex;
+    background: linear-gradient(to bottom, #89c1f3, #3648ee);
+    height:100vh;
+}

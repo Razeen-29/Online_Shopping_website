@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+	<meta charset="utf-8" >
+	<link rel="stylesheet" href="style.css">
+    <title>Calculate Easter Date</title>
+</head>
+<body>
+ <form action="cgi-bin/easter.py" method="GET">
+	<h1>Calculate Easter Day</h1>
+	<input type="number" name="year" id="year" value="2024" placeholder="Enter Year : (yyyy)"><br>
+	
+	<label for="numeric_format">Select Output Format:</label><br>
+
+	<label><input type="radio" id="numeric_format" name="format" value="numeric"> Like NUMERIC (dd/mm/year)</label><br>
+	<label><input type="radio" id="verbose_format" name="format" value="verbose"> Like VERBOSE (day - month - year)</label><br>
+	<label><input type="radio" id="both_format" name="format" value="both"> Both</label><br>
+	
+	<div class="buttonbox">
+		<input type="submit" name="send" value="Send">
+		<input type="reset" name="clear" value="Clear">
+	</div>
+ </form>
+</body>
+</html>
